@@ -27,32 +27,40 @@ The coding has been done in python in the pyCharm environment.
 # •	Input/output (screenshots) along with code snippets
 ## Task 1:
 Code with output:
- 
+
+![](https://github.com/pabolusandeep1/python/blob/master/lab2/documentation/1code.JPG)
 
 Output:
- 
+
+![](https://github.com/pabolusandeep1/python/blob/master/lab2/documentation/1output.JPG) 
  
 ## Task 2:
 Code with output:
- 
+
+![](https://github.com/pabolusandeep1/python/blob/master/lab2/documentation/2code.JPG) 
 
 Output:
- 
+
+![](https://github.com/pabolusandeep1/python/blob/master/lab2/documentation/2output.JPG) 
 
 ## Task 3:
 Code with Output:
- 
- 
+
+![](https://github.com/pabolusandeep1/python/blob/master/lab2/documentation/3.1code.JPG)
+![](https://github.com/pabolusandeep1/python/blob/master/lab2/documentation/3.2code.JPG)
+
 Output: 
 
+![](https://github.com/pabolusandeep1/python/blob/master/lab2/documentation/3output.JPG)
  
 ## Task 4:
 Code with output:
- 
+
+![](https://github.com/pabolusandeep1/python/blob/master/lab2/documentation/4code.JPG) 
 
 Output:
- 
 
+![](https://github.com/pabolusandeep1/python/blob/master/lab2/documentation/4output.JPG) 
 
 # •	Explain the implementation including code snippet
 Each and every code is explained with the comments beside every line in the images below :
@@ -68,15 +76,17 @@ Within each if conditions I have stated the related task that needs to be perfor
 The last is the break statement so as to get out of the loop and prevent the loop from entering a never-ending state.
 ## Task 3: THE PREREQUISITES:
 	The 5 classes:
-1.
- 
-2. 
- 
-3.
- 
-4.
 
-5. 
+1.
+![](https://github.com/pabolusandeep1/python/blob/master/lab2/documentation/3.11.JPG)
+2.
+![](https://github.com/pabolusandeep1/python/blob/master/lab2/documentation/3.22.JPG )
+3.
+![](https://github.com/pabolusandeep1/python/blob/master/lab2/documentation/3.33.JPG)
+4.
+![](https://github.com/pabolusandeep1/python/blob/master/lab2/documentation/3.44.JPG)
+5.
+![](https://github.com/pabolusandeep1/python/blob/master/lab2/documentation/3.55.JPG )
   
 	The init constructor is present in all the classes indicated in the comments 
 	The super call is present in the passenger class
